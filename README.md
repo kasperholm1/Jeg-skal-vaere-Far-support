@@ -51,4 +51,4 @@ Regler om barsel, faderskab og navngivning kan ændre sig. Følg de officielle l
 
 ## Kontakt
 
-Har du spørgsmål til privatliv, kan du skrive til kontakt@jegskalvaerefar.dk. Det er den samme adresse som Send feedback.
+Har du spørgsmål til privatliv, kan du skrive til kasper.holm@outlook.dk. Det er den samme adresse som Send feedback.
